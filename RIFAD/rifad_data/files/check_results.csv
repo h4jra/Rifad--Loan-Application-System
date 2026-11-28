@@ -1,0 +1,13 @@
+check_id,application_id,seq,check_name,required_value,customer_value,passed,message
+APP-0001-1,APP-0001,1,Credit score,650,735,1,Your credit score meets the minimum
+APP-0001-2,APP-0001,2,Loan amount,4500000,2500000,1,The requested amount is within the allowed maximum
+APP-0002-1,APP-0002,1,Credit score,700,735,1,Your credit score meets the minimum
+APP-0002-2,APP-0002,2,Loan amount,1500000,2000000,0,"Requested amount exceeds the maximum of PKR 1,500,000"
+APP-0003-1,APP-0003,1,Credit score,720,735,1,Your credit score meets the minimum
+APP-0003-2,APP-0003,2,Loan amount,9000000,6000000,1,The requested amount is within the allowed maximum
+APP-0004-1,APP-0004,1,Credit score,700,680,0,Your credit score of 680 is below the minimum of 700 for a personal loan
+APP-0004-2,APP-0004,2,Loan amount,900000,500000,1,The requested amount is within the allowed maximum
+APP-0005-1,APP-0005,1,Credit score,650,680,1,Your credit score meets the minimum
+APP-0005-2,APP-0005,2,Loan amount,2700000,1200000,1,The requested amount is within the allowed maximum
+APP-0006-1,APP-0006,1,Credit score,650,610,0,Your credit score of 610 is below the minimum of 650 for an auto loan
+APP-0006-2,APP-0006,2,Loan amount,1800000,800000,1,The requested amount is within the allowed maximum

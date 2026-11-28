@@ -1,0 +1,5 @@
+user_id,role,full_name,email,password_hash,cnic,phone,monthly_income,credit_score
+ADM-001,Admin,System Admin,admin@rifad.com,e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7,,,,
+CUS-0001,Customer,Ali Raza,ali@mail.com,d3dec3f35387156495cbc21471313f87155f878f3435b693f50077c2be479033,3520212345671,03001234567,150000,735
+CUS-0002,Customer,Sara Khan,sara@mail.com,727b72b90d4ab705ac2c6b35ef02c5ff791006c46560568471b9068c247c31b8,6110176543212,03111234567,90000,680
+CUS-0003,Customer,Bilal Hussain,bilal@mail.com,238b56c5489577d58d3e54172fa9e739920d29a2de6b27d1a96e09786e2b5f72,3740511122233,03211234567,60000,610

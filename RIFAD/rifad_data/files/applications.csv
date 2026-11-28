@@ -1,0 +1,7 @@
+application_id,customer_id,loan_type,requested_amount,submission_date,income_snapshot,score_snapshot,state,note,approved,decision_date,approved_amount,min_score_used,multiplier_used,reason
+APP-0001,CUS-0001,Auto,2500000,2026-11-27,150000,735,Disbursed,,1,2026-11-27,2500000,650,30,All eligibility criteria met
+APP-0002,CUS-0001,Personal,2000000,2026-11-27,150000,735,Rejected,,0,2026-11-27,0,700,10,"Requested amount exceeds the maximum of PKR 1,500,000."
+APP-0003,CUS-0001,Home,6000000,2026-11-27,150000,735,Disbursed,,1,2026-11-27,6000000,720,60,All eligibility criteria met
+APP-0004,CUS-0002,Personal,500000,2026-11-27,90000,680,Rejected,,0,2026-11-27,0,700,10,Your credit score of 680 is below the minimum of 700 for a personal loan.
+APP-0005,CUS-0002,Auto,1200000,2026-11-27,90000,680,Disbursed,,1,2026-11-27,1200000,650,30,All eligibility criteria met
+APP-0006,CUS-0003,Auto,800000,2026-11-27,60000,610,Rejected,,0,2026-11-27,0,650,30,Your credit score of 610 is below the minimum of 650 for an auto loan.
